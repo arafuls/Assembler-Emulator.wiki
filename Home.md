@@ -1,6 +1,6 @@
 Welcome to the Assembler-Emulator wiki!
 
-The code within this repository mimics a decimal computer with only 10,000 words worth of memory, where each word consisting of 6 digits.
+The code within this repository mimics a decimal computer with only 10,000 words worth of memory, where each word consists of 6 digits.
 
 The machine language for this computer is structured as:
 [    2 digits    |    4 digits     ]
